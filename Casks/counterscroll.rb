@@ -17,7 +17,8 @@ cask "counterscroll" do
   zap trash: "~/Library/Containers/dev.mulroy.counterscroll"
 
   caveats <<~EOS
-    Counterscroll has no Apple certificate, so macOS stops it the first time. Open
+    Counterscroll has no Apple certificate, so macOS stops it the first time. In that
+    dialog click "Done", not "Move to Trash". Then open
       System Settings > Privacy & Security
     and click "Open Anyway". The app then says which permission it needs.
 
