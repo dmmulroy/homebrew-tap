@@ -1,6 +1,6 @@
 cask "counterscroll" do
-  version "0.1.0"
-  sha256 "6e95b21a47c9fafc5e8d1274c48a3cee08d6552ce5ac94a795c414da1471ea27"
+  version "0.1.1"
+  sha256 "9710330f0d78b112e999843989c2e65676f7a2a6897abc4876f6a7c5c5b1c1d9"
 
   url "https://github.com/dmmulroy/counterscroll/releases/download/v#{version}/counterscroll-macos-arm64.zip"
   name "Counterscroll"
@@ -17,7 +17,8 @@ cask "counterscroll" do
   zap trash: "~/Library/Containers/dev.mulroy.counterscroll"
 
   caveats <<~EOS
-    Counterscroll has no Apple certificate, so macOS stops it the first time. Open
+    Counterscroll has no Apple certificate, so macOS stops it the first time. In that
+    dialog click "Done", not "Move to Trash". Then open
       System Settings > Privacy & Security
     and click "Open Anyway". The app then says which permission it needs.
 
