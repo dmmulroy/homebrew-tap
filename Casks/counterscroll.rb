@@ -1,6 +1,6 @@
 cask "counterscroll" do
-  version "0.2.2"
-  sha256 "b7b1e2e89a063fb5145b835ca4bae391868aabf79ce4a650c72774b25192d172"
+  version "0.2.3"
+  sha256 "79271c59208c65cac8305b4776cb6ef8a9fd182c11871a96637cbc76c27cfa4a"
 
   url "https://github.com/dmmulroy/counterscroll/releases/download/v#{version}/counterscroll-macos-arm64.zip"
   name "Counterscroll"
